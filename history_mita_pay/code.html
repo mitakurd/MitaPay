@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mita Pay - Transaction History</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="../assets/css/main.css" rel="stylesheet"/>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" defer></script>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen pb-[100px] md:pb-0 flex flex-col md:flex-row">
+<!-- TopAppBar (Web & Mobile) -->
+<header class="w-full top-0 sticky bg-background dark:bg-background z-40 hidden md:flex">
+<div class="flex justify-between items-center px-container-margin py-4 w-full flat no shadows bg-background dark:bg-background border-b border-surface-variant md:hidden">
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">Good morning, Mita</h1>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant hover:opacity-80 transition-opacity cursor-pointer" data-icon="notifications">notifications</span>
+<img alt="User Profile" class="w-10 h-10 rounded-full object-cover" data-alt="A close-up studio portrait of a professional woman smiling gently. The lighting is soft and bright, casting minimal shadows, set against a pristine, light-mode background. The mood is confident, premium, and welcoming, fitting perfectly within a refined, minimalist corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGQol4weqBFoyE1FXBQyYsoftftgyr3CCGLl5uGKPLRRd1vEyf_gl4kzxGLLTkWHLF5wneZG6LnBWbqe0n8Mz2CW5vzNvlKK_O_MjaoaxhzM3_JVDppdbFMOVo1th_lf0oriqgbax4bSkBFfaZ_9yBKZ6fDSuaLGZLpr2tI9nW8wGzo7dNwJIR9D36NYTgmmNjrR_md91QSVHLMhpbjllQOcufALLNUKlNZRvdo0sO_igjIhJs4lCvsADEiLJYmSC1MnsdbnKgc6ai"/>
+</div>
+</div>
+</header>
+<!-- SideNav (Web Only) -->
+<nav class="hidden md:flex flex-col w-64 bg-surface-container-lowest h-screen sticky top-0 border-r border-surface-variant pt-6 px-4 shadow-[0px_4px_20px_rgba(2,4,75,0.05)]">
+<h1 class="font-headline-md text-headline-md font-bold text-primary px-4 mb-8">Mita Pay</h1>
+<ul class="space-y-2 flex-grow">
+<li><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-variant transition-colors" href="#"><span class="material-symbols-outlined" data-icon="home">home</span><span class="font-button text-button">Home</span></a></li>
+<li><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-variant transition-colors" href="#"><span class="material-symbols-outlined" data-icon="qr_code_scanner">qr_code_scanner</span><span class="font-button text-button">QR Code</span></a></li>
+<li><a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary text-on-primary" href="#"><span class="material-symbols-outlined" data-icon="history" style="font-variation-settings: 'FILL' 1;">history</span><span class="font-button text-button">History</span></a></li>
+<li><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-variant transition-colors" href="#"><span class="material-symbols-outlined" data-icon="credit_card">credit_card</span><span class="font-button text-button">Cards</span></a></li>
+<li><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-variant transition-colors" href="#"><span class="material-symbols-outlined" data-icon="person">person</span><span class="font-button text-button">Profile</span></a></li>
+</ul>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-3xl mx-auto px-container-margin py-6 flex flex-col gap-stack-lg">
+<!-- Mobile Header (Visible only on md:hidden if no top app bar was specified for mobile, but JSON says TopAppBar is sticky top-0. Adapting for Mobile) -->
+<div class="md:hidden flex justify-between items-center w-full mb-2">
+<h1 class="font-headline-md text-headline-md font-bold text-primary">History</h1>
+<img alt="User Profile" class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="A close-up studio portrait of a professional woman smiling gently. The lighting is soft and bright, casting minimal shadows, set against a pristine, light-mode background. The mood is confident, premium, and welcoming, fitting perfectly within a refined, minimalist corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUwq99A6Zl4NFGYe1uGImz9Fi_-_RT6vQ7U-tXLQiDpyJKz-o-E6-9mes99SDWgvzNhneIZUHk3l2S0jiIi2F50heYoFPlWLp5u8bMBNeI-7n9uxC0WYQ788p7z-N1tv6rRnzbtaw2ma7UYZaFGs0_ndpaolNLEeU5MlfOJpDe03X93h1URyswdN7DDNVPxILeWXoYzVWJe3gl0v80u6-1Tywc7YKdrncpmE2-wMcWC94iYqPjEOzuXjwg8WIZFQERa8eZFSoNfliT"/>
+</div>
+<!-- Search & Filter Bar -->
+<div class="flex items-center gap-gutter">
+<div class="flex-grow relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full h-[52px] pl-12 pr-4 bg-surface-container-lowest border border-outline-variant rounded-[12px] font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary-fixed shadow-[0px_4px_15px_rgba(2,4,75,0.03)] transition-all" placeholder="Search transactions..." type="text"/>
+</div>
+<button class="w-[52px] h-[52px] flex items-center justify-center bg-surface-container-lowest border border-outline-variant rounded-[12px] text-on-surface hover:bg-surface-variant transition-colors shadow-[0px_4px_15px_rgba(2,4,75,0.03)] shrink-0">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+</button>
+</div>
+<!-- Monthly Summary Bento Cards -->
+<div class="grid grid-cols-2 gap-gutter">
+<div class="bg-surface-container-lowest rounded-[16px] p-[20px] shadow-[0px_4px_20px_rgba(2,4,75,0.05)] border border-surface-variant/50 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary-container/10 rounded-bl-full -mr-4 -mt-4"></div>
+<div class="flex flex-col gap-stack-sm relative z-10">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-[#E6F4EA] flex items-center justify-center text-[#137333]">
+<span class="material-symbols-outlined text-[16px]" data-icon="arrow_downward">arrow_downward</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Total In</span>
+</div>
+<span class="font-display-lg text-display-lg text-primary mt-2">+$4,250.00</span>
+<span class="font-label-md text-label-md text-outline">Oct 1 - Oct 31</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-[16px] p-[20px] shadow-[0px_4px_20px_rgba(2,4,75,0.05)] border border-surface-variant/50 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-24 h-24 bg-error-container/20 rounded-bl-full -mr-4 -mt-4"></div>
+<div class="flex flex-col gap-stack-sm relative z-10">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-error-container flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[16px]" data-icon="arrow_upward">arrow_upward</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Total Out</span>
+</div>
+<span class="font-display-lg text-display-lg text-on-surface mt-2">-$1,842.50</span>
+<span class="font-label-md text-label-md text-outline">Oct 1 - Oct 31</span>
+</div>
+</div>
+</div>
+<!-- Transactions List -->
+<div class="bg-surface-container-lowest rounded-[16px] shadow-[0px_4px_20px_rgba(2,4,75,0.04)] overflow-hidden">
+<div class="p-[20px] border-b border-surface-variant flex justify-between items-center bg-surface-bright">
+<h2 class="font-headline-sm text-headline-sm text-primary">Recent Transactions</h2>
+</div>
+<div class="flex flex-col">
+<!-- Transaction Item 1 (Debit) -->
+<div class="p-[20px] flex items-center justify-between border-b border-surface-variant last:border-b-0 hover:bg-surface-container-low transition-colors group cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+</div>
+<div class="flex flex-col">
+<span class="font-button text-button text-on-surface">Whole Foods Market</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Groceries • Oct 24, 2:30 PM</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="font-button text-button text-on-surface">-$145.20</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-label-md text-label-md text-[10px] uppercase">Completed</span>
+</div>
+</div>
+<!-- Transaction Item 2 (Credit) -->
+<div class="p-[20px] flex items-center justify-between border-b border-surface-variant last:border-b-0 hover:bg-surface-container-low transition-colors group cursor-pointer">
+<div class="flex items-center gap-4">
+<img alt="Sender" class="w-12 h-12 rounded-full object-cover shrink-0" data-alt="A portrait of a male professional in his 30s wearing a light blue dress shirt. The background is a blurred modern office setting with cool, daylight tones. The overall look is clean, high-end, and perfectly aligned with a premium corporate design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq81hcxgY-r1xE0Y2NzCZjifTQSxIA9SHPJI-lC1_dAsJK_nLhp69Jf1o72nmC58kuIAXm3nihgPPDyj0f5cnExWFb50Joi3nx2j9JgZP4ogmGMLurTCr0zpzq9hfm56kuMuYDrXhfKkzD-7qmCv1uRpeBaV0gIUBaVgwODcqBHxHO6LcJSe9bMtrEmmDC3uD698URJ6zxqyJ3mpoS9RDoqxTAlQ0gKD3yeylsP0gNK1BQR7Wb8BLiZ_CffSUiK1hgaqy--ZKXqTwD"/>
+<div class="flex flex-col">
+<span class="font-button text-button text-on-surface">Alex Johnson</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Transfer • Oct 23, 10:15 AM</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="font-button text-button text-[#137333]">+$500.00</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-label-md text-label-md text-[10px] uppercase">Completed</span>
+</div>
+</div>
+<!-- Transaction Item 3 (Debit - Pending) -->
+<div class="p-[20px] flex items-center justify-between border-b border-surface-variant last:border-b-0 hover:bg-surface-container-low transition-colors group cursor-pointer opacity-80">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant shrink-0">
+<span class="material-symbols-outlined" data-icon="local_cafe">local_cafe</span>
+</div>
+<div class="flex flex-col">
+<span class="font-button text-button text-on-surface">Starbucks</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Food &amp; Drink • Oct 23, 8:45 AM</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="font-button text-button text-on-surface">-$6.50</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md text-[10px] uppercase">Pending</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface-container-lowest dark:bg-surface-container-lowest shadow-[0px_-4px_20px_rgba(2,4,75,0.05)] shadow-lg md:hidden flex justify-around items-center px-4 py-3 pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="qr_code_scanner">qr_code_scanner</span>
+<span class="font-label-md text-label-md mt-1">QR Code</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container rounded-xl px-3 py-1.5 after:content-[''] after:w-1 after:h-1 after:bg-secondary-container after:rounded-full after:mt-1 Active: scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="history" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-label-md text-label-md mt-1">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="credit_card">credit_card</span>
+<span class="font-label-md text-label-md mt-1">Cards</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

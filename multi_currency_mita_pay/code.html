@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mita Pay - My Currencies</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="../assets/css/main.css" rel="stylesheet"/>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" defer></script>
+  </head>
+<body class="bg-background text-on-surface antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-background dark:bg-background z-40">
+<div class="flex justify-between items-center px-container-margin py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-variant flex-shrink-0">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A professional headshot of a young woman with a warm smile, set against a clean, bright, and minimalist background. The lighting is soft and even, highlighting her features gently. The overall aesthetic is polished and corporate modern, fitting for a premium fintech application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBFRearxiJJWsHpvTWq_wBDK2VP7wfTEi4rfQWnmb_GzDu1pzX0k_GMc-s34dIrGJHTWCIZAsqWn0ZjBG7Gd_BErPBiJ3iLhk3vPeLULsIV4z-m_kDPk_PG4U8_v59NmzeaXv7lyj6-m4rIBzfsk2AiGh3P88fQAGDAd5WvK5Aiz0g7shCPEMluU6ldOPYSwGO-bLJo5z92F7Wujb_bkmip2j-dXfPXBekW_5f1wujz41Gz76uFWk2sNR0_1iqZeHTvmjWNbGG-hHJ"/>
+</div>
+<h1 class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed">Good morning, Mita</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-variant transition-colors text-primary dark:text-primary-fixed">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="px-container-margin pt-2 max-w-3xl mx-auto md:py-8">
+<!-- Page Title & Total Balance -->
+<div class="mb-6">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">My Currencies</h2>
+<div class="text-surface-tint font-label-md text-label-md">Total Balance (USD Equivalent)</div>
+<div class="font-display-lg text-display-lg text-primary mt-1">$14,250.00</div>
+</div>
+<!-- Wallets Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+<!-- USD Wallet -->
+<div class="bg-surface-container-lowest rounded-xl p-5 ambient-shadow hover:opacity-80 transition-opacity cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-primary">attach_money</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface">USD</div>
+<div class="font-label-md text-label-md text-on-surface-variant">US Dollar</div>
+</div>
+</div>
+</div>
+<div class="font-headline-md text-headline-md text-primary">$4,500.00</div>
+<div class="font-label-md text-label-md text-surface-tint mt-1">Primary Account</div>
+</div>
+<!-- EUR Wallet -->
+<div class="bg-surface-container-lowest rounded-xl p-5 ambient-shadow hover:opacity-80 transition-opacity cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-primary">euro</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface">EUR</div>
+<div class="font-label-md text-label-md text-on-surface-variant">Euro</div>
+</div>
+</div>
+</div>
+<div class="font-headline-md text-headline-md text-primary">€5,200.00</div>
+<div class="font-label-md text-label-md text-surface-tint mt-1">≈ $5,668.00</div>
+</div>
+<!-- GBP Wallet -->
+<div class="bg-surface-container-lowest rounded-xl p-5 ambient-shadow hover:opacity-80 transition-opacity cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-primary">currency_pound</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface">GBP</div>
+<div class="font-label-md text-label-md text-on-surface-variant">British Pound</div>
+</div>
+</div>
+</div>
+<div class="font-headline-md text-headline-md text-primary">£3,200.00</div>
+<div class="font-label-md text-label-md text-surface-tint mt-1">≈ $4,082.00</div>
+</div>
+<!-- Add Currency Button -->
+<button class="bg-transparent border-2 border-dashed border-outline-variant rounded-xl p-5 flex flex-col items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-colors min-h-[140px]">
+<span class="material-symbols-outlined mb-2 text-[32px]">add_circle</span>
+<span class="font-button text-button">Add Currency</span>
+</button>
+</div>
+<!-- Currency Converter Tool -->
+<div class="bg-surface-container-lowest rounded-[16px] p-[20px] ambient-shadow mb-8">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Convert</h3>
+<div class="inline-flex items-center gap-1 bg-surface-container px-2 py-1 rounded-full">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span class="font-label-md text-label-md text-on-surface-variant">Live Rate</span>
+</div>
+</div>
+<div class="space-y-4">
+<!-- From Input -->
+<div class="relative bg-surface-container-low rounded-xl p-4 border border-transparent input-focus-glow transition-all">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">From</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Balance: €5,200.00</span>
+</div>
+<div class="flex justify-between items-center">
+<input aria-label="Amount to convert" class="bg-transparent border-none p-0 font-headline-md text-headline-md text-on-surface w-1/2 focus:ring-0" type="text" value="1,000"/>
+<button class="flex items-center gap-2 bg-surface-container-lowest px-3 py-1.5 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-[20px]">euro</span>
+<span class="font-button text-button">EUR</span>
+<span class="material-symbols-outlined text-[20px]">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Swap Button -->
+<div class="flex justify-center -my-3 relative z-10">
+<button class="w-10 h-10 bg-surface-container-lowest rounded-full shadow-md flex items-center justify-center text-primary hover:bg-surface-variant transition-colors border border-outline-variant">
+<span class="material-symbols-outlined">swap_vert</span>
+</button>
+</div>
+<!-- To Input -->
+<div class="relative bg-surface-container-low rounded-xl p-4 border border-transparent input-focus-glow transition-all">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">To</span>
+<span class="font-label-md text-label-md text-on-surface-variant">1 EUR = 1.09 USD</span>
+</div>
+<div class="flex justify-between items-center">
+<input aria-label="Converted amount" class="bg-transparent border-none p-0 font-headline-md text-headline-md text-on-surface w-1/2 focus:ring-0" readonly="" type="text" value="1,090.00"/>
+<button class="flex items-center gap-2 bg-surface-container-lowest px-3 py-1.5 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-[20px]">attach_money</span>
+<span class="font-button text-button">USD</span>
+<span class="material-symbols-outlined text-[20px]">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full h-[52px] bg-primary text-on-primary rounded-[14px] font-button text-button flex items-center justify-center hover:opacity-90 active:scale-95 transition-all mt-6">
+                    Convert
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-surface-container-lowest dark:bg-surface-container-lowest shadow-[0px_-4px_20px_rgba(2,4,75,0.05)] rounded-t-xl z-50">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">qr_code_scanner</span>
+<span class="font-label-md text-label-md mt-1">QR Code</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">history</span>
+<span class="font-label-md text-label-md mt-1">History</span>
+</a>
+<!-- Active Nav Item -->
+<a class="flex flex-col items-center justify-center bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container rounded-xl px-3 py-1.5 after:content-[''] after:w-1 after:h-1 after:bg-secondary-container after:rounded-full after:mt-1 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">credit_card</span>
+<span class="font-label-md text-label-md mt-1">Cards</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

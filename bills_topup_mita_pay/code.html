@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mita Pay - Bills &amp; TopUp</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="../assets/css/main.css" rel="stylesheet"/>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" defer></script>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-safe">
+<!-- TopAppBar -->
+<header class="bg-background w-full top-0 sticky flex justify-between items-center px-container-margin py-4 z-40 flat no shadows">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high flex-shrink-0">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="A professional headshot of a smiling woman in her early thirties with dark hair, set against a clean, softly lit neutral background. The lighting is high-key and flattering, suitable for a modern fintech app profile picture, evoking trust and approachability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2EvYqjntls15LB56CEOKyLZDTfLGvPp_LzTD5FMmk2y5fbzkDn5gB6voGgK4_SZUX2ErGAnmnPYZ6wdBv7TkrNlnnDZO6U9XtkE-ryVYX_uqaZBqeXZIo25eL6GKtM30yj4dcA4EYsFxcDxIvNw2Kpg36q97i4zwBdqIy5mc6EaewnWfD_OA0cwRzL5DFJAfuRMTVu-gS-aGVWU5aDWD7GnJcElqm_3bOCtGBRP2X1ql68zK1_fj-F54bReascxMoPEXC4gzTZixm"/>
+</div>
+<h1 class="font-headline-sm text-headline-sm text-primary">Good morning, Mita</h1>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-primary hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<main class="px-container-margin py-stack-md flex flex-col gap-section-padding pb-32">
+<!-- Action Toggle -->
+<div class="flex bg-surface-container-high p-1 rounded-[14px]">
+<button class="flex-1 py-2 font-button text-button bg-primary text-on-primary rounded-[10px] shadow-sm">Pay Bills</button>
+<button class="flex-1 py-2 font-button text-button text-on-surface-variant hover:text-primary transition-colors">Mobile TopUp</button>
+</div>
+<!-- Bill Payment Section -->
+<section class="flex flex-col gap-stack-lg">
+<!-- Categories Grid -->
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-background mb-stack-md">Categories</h2>
+<div class="grid grid-cols-4 gap-gutter">
+<button class="flex flex-col items-center gap-stack-sm p-3 rounded-xl bg-surface-container-lowest shadow-[0_4px_20px_rgba(2,4,75,0.05)] border border-transparent hover:border-primary-fixed transition-all">
+<div class="w-12 h-12 rounded-full bg-primary-fixed-dim flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<span class="font-label-md text-label-md text-on-background">Electricity</span>
+</button>
+<button class="flex flex-col items-center gap-stack-sm p-3 rounded-xl bg-surface-container-lowest shadow-[0_4px_20px_rgba(2,4,75,0.05)] border border-transparent hover:border-primary-fixed transition-all">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">water_drop</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Water</span>
+</button>
+<button class="flex flex-col items-center gap-stack-sm p-3 rounded-xl bg-surface-container-lowest shadow-[0_4px_20px_rgba(2,4,75,0.05)] border border-transparent hover:border-primary-fixed transition-all">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">wifi</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Internet</span>
+</button>
+<button class="flex flex-col items-center gap-stack-sm p-3 rounded-xl bg-surface-container-lowest shadow-[0_4px_20px_rgba(2,4,75,0.05)] border border-transparent hover:border-primary-fixed transition-all">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">tv</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">TV</span>
+</button>
+</div>
+</div>
+<!-- Payment Form -->
+<div class="bg-surface-container-lowest p-container-margin rounded-[16px] shadow-[0_10px_30px_rgba(2,4,75,0.04)] flex flex-col gap-stack-md">
+<div class="flex flex-col gap-stack-sm">
+<label class="font-label-md text-label-md text-on-surface-variant">Account Number</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline">tag</span>
+<input class="w-full pl-12 pr-4 py-3 rounded-[12px] border border-outline-variant bg-background font-body-md text-body-md text-on-background focus:border-primary focus:ring-2 focus:ring-primary-fixed focus:outline-none transition-all" placeholder="Enter account number" type="text" value="9876543210"/>
+</div>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<label class="font-label-md text-label-md text-on-surface-variant">Amount Due</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 font-headline-sm text-headline-sm text-primary">$</span>
+<input class="w-full pl-10 pr-4 py-3 rounded-[12px] border border-outline-variant bg-surface-container-low font-headline-sm text-headline-sm text-on-background focus:outline-none" readonly="" type="text" value="84.50"/>
+</div>
+</div>
+<button class="w-full h-[52px] bg-primary text-on-primary rounded-[14px] font-button text-button mt-2 hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+                    Pay Now
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Recent History -->
+<section>
+<div class="flex justify-between items-end mb-stack-md">
+<h2 class="font-headline-sm text-headline-sm text-on-background">Recent Payments</h2>
+<button class="font-label-md text-label-md text-primary">View All</button>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl shadow-[0_2px_10px_rgba(2,4,75,0.03)]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-background font-medium">City Power Co.</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Today, 09:41 AM</span>
+</div>
+</div>
+<span class="font-body-lg text-body-lg text-on-background font-semibold">-$84.50</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl shadow-[0_2px_10px_rgba(2,4,75,0.03)]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">wifi</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-background font-medium">GlobalNet ISP</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Yesterday</span>
+</div>
+</div>
+<span class="font-body-lg text-body-lg text-on-background font-semibold">-$45.00</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface-container-lowest shadow-[0px_-4px_20px_rgba(2,4,75,0.05)] fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe z-50 rounded-t-xl md:hidden">
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-xl px-3 py-1.5 after:content-[''] after:w-1 after:h-1 after:bg-secondary-container after:rounded-full after:mt-1 hover:bg-surface-variant transition-colors Active: scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors" href="#">
+<span class="material-symbols-outlined">qr_code_scanner</span>
+<span class="font-label-md text-label-md mt-1">QR Code</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-label-md text-label-md mt-1">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors" href="#">
+<span class="material-symbols-outlined">credit_card</span>
+<span class="font-label-md text-label-md mt-1">Cards</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mita Pay - Security &amp; Privacy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="../assets/css/main.css" rel="stylesheet"/>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" defer></script>
+  </head>
+<body class="bg-surface-container-low text-on-surface font-body-md antialiased md:bg-background has-bottom-nav">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-background dark:bg-background z-40 hidden md:flex md:justify-between md:items-center px-container-margin py-4">
+<div class="flex items-center gap-gutter">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden">
+<img alt="User profile photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqdhDjRHDvCeBQS-dU0qmBebLukOc1RDHrH1JTRurBmvAPFUxSHb4Sm8Sk_q_QJe7nY7o-0lj7wt2JKZt8ODLNFjvn788IRGsWY_CiUYhjF4oKnIfdxOmeUkNXyuACuIS4xe344yH5wKgfO682INf40raHM8bqPChzQL617EBGaKJ9haccWy2Y469rCUlEY-G_iY7MtRA-04YyQHSlNVBC3D1zESI99gMlxEV1K_JAnXAAsOw5GulhU0HI0raMac_TaPWtQeJGuybw"/>
+</div>
+<h1 class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed">Good morning, Mita</h1>
+</div>
+<div class="flex gap-4">
+<button class="hover:opacity-80 transition-opacity text-on-surface-variant dark:text-on-surface-variant p-2">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="hover:opacity-80 transition-opacity text-primary dark:text-primary-fixed p-2">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<!-- Mobile Header (Specific to this screen if needed, or rely on TopAppBar above if responsive, but instructions say no top nav on mobile. We'll use a simple back button header for mobile as it's a sub-screen conceptually, though instructions say "Destination" rule. Let's assume this is accessed via Profile and is a sub-page, but to strictly follow: if Profile is active, we highlight it. Let's make it look like a top-level Profile tab section.) -->
+<div class="md:hidden w-full top-0 sticky bg-surface-container-low px-container-margin py-4 z-40 flex items-center justify-between">
+<button class="text-primary p-2 -ml-2">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm text-primary font-bold">Security &amp; Privacy</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</div>
+<main class="max-w-3xl mx-auto px-container-margin py-section-padding md:pt-8 flex flex-col gap-stack-lg">
+<!-- Security Score Bento -->
+<section class="bg-surface-container-lowest rounded-xl ambient-shadow p-[20px] flex flex-col gap-stack-sm md:flex-row md:items-center md:justify-between">
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-sm text-headline-sm text-primary">Security Score</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Your account is well protected.</p>
+</div>
+<div class="flex flex-col gap-2 md:w-1/2">
+<div class="flex justify-between items-end">
+<span class="font-display-lg text-display-lg text-primary">80%</span>
+<span class="font-label-md text-label-md text-[#10B981] flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">check_circle</span> Good</span>
+</div>
+<div class="w-full bg-surface-variant rounded-full h-2">
+<div class="bg-[#10B981] h-2 rounded-full" style="width: 80%"></div>
+</div>
+</div>
+</section>
+<!-- KYC Verification -->
+<section class="bg-surface-container-lowest rounded-xl ambient-shadow p-[20px] flex items-center justify-between">
+<div class="flex items-center gap-gutter">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-primary">Identity Verification</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">KYC Level 2</p>
+</div>
+</div>
+<div class="bg-[#D1FAE5] text-[#065F46] px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified_user</span>
+<span class="font-label-md text-label-md">VERIFIED</span>
+</div>
+</section>
+<!-- Settings List -->
+<section class="flex flex-col gap-stack-md">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider px-2">Authentication</h3>
+<div class="bg-surface-container-lowest rounded-xl ambient-shadow flex flex-col">
+<!-- Biometric Login -->
+<div class="p-[20px] border-b border-surface-variant flex items-center justify-between">
+<div class="flex items-center gap-gutter">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="fingerprint">fingerprint</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-lg text-body-lg text-on-surface">Biometric Login</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Use FaceID or Fingerprint</span>
+</div>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer transition-transform duration-200 ease-in-out border-surface-variant translate-x-6 z-10" id="biometric-toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary cursor-pointer" for="biometric-toggle"></label>
+</div>
+</div>
+<!-- 2FA -->
+<div class="p-[20px] border-b border-surface-variant flex items-center justify-between">
+<div class="flex items-center gap-gutter">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="phonelink_lock">phonelink_lock</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-lg text-body-lg text-on-surface">Two-Factor Auth (2FA)</span>
+<span class="font-body-md text-body-md text-on-surface-variant">SMS &amp; Authenticator App</span>
+</div>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer transition-transform duration-200 ease-in-out border-surface-variant translate-x-6 z-10" id="2fa-toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary cursor-pointer" for="2fa-toggle"></label>
+</div>
+</div>
+<!-- Email Auth -->
+<div class="p-[20px] flex items-center justify-between">
+<div class="flex items-center gap-gutter">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="mail_lock">mail_lock</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-lg text-body-lg text-on-surface">Email Authentication</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Require OTP for transfers</span>
+</div>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer transition-transform duration-200 ease-in-out border-surface-variant z-10" id="email-toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-surface-variant cursor-pointer" for="email-toggle"></label>
+</div>
+</div>
+</div>
+</section>
+<!-- Access Controls -->
+<section class="flex flex-col gap-stack-md">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider px-2">Access &amp; Alerts</h3>
+<div class="bg-surface-container-lowest rounded-xl ambient-shadow flex flex-col">
+<!-- Change PIN -->
+<button class="p-[20px] border-b border-surface-variant flex items-center justify-between hover:bg-surface-container-low transition-colors text-left w-full">
+<div class="flex items-center gap-gutter">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="pin">pin</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-lg text-body-lg text-on-surface">Change PIN</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Update your 6-digit transaction PIN</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</button>
+<!-- Change Password -->
+<button class="p-[20px] border-b border-surface-variant flex items-center justify-between hover:bg-surface-container-low transition-colors text-left w-full">
+<div class="flex items-center gap-gutter">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="password">password</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-lg text-body-lg text-on-surface">Change Password</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Last changed 45 days ago</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</button>
+<!-- Active Sessions -->
+<button class="p-[20px] border-b border-surface-variant flex items-center justify-between hover:bg-surface-container-low transition-colors text-left w-full">
+<div class="flex items-center gap-gutter">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="devices">devices</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-lg text-body-lg text-on-surface">Active Sessions</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Manage logged in devices</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="bg-surface-variant text-on-surface-variant rounded-full px-2 py-0.5 text-xs">2</span>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+</button>
+<!-- Suspicious Activity Alert -->
+<div class="p-[20px] flex items-center justify-between">
+<div class="flex items-center gap-gutter">
+<div class="w-10 h-10 rounded-full bg-[#ffdad6] flex items-center justify-center text-[#93000a]">
+<span class="material-symbols-outlined" data-icon="warning">warning</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-lg text-body-lg text-on-surface">Suspicious Activity Alerts</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Get notified of unusual logins</span>
+</div>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer transition-transform duration-200 ease-in-out border-surface-variant translate-x-6 z-10" id="alert-toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary cursor-pointer" for="alert-toggle"></label>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-surface-container-lowest dark:bg-surface-container-lowest z-50 rounded-t-xl shadow-[0px_-4px_20px_rgba(2,4,75,0.05)] shadow-lg">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors font-label-md text-label-md">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span>Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors font-label-md text-label-md">
+<span class="material-symbols-outlined mb-1" data-icon="qr_code_scanner">qr_code_scanner</span>
+<span>QR Code</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors font-label-md text-label-md">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+<span>History</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors font-label-md text-label-md">
+<span class="material-symbols-outlined mb-1" data-icon="credit_card">credit_card</span>
+<span>Cards</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container rounded-xl px-3 py-1.5 after:content-[''] after:w-1 after:h-1 after:bg-secondary-container after:rounded-full after:mt-1 font-label-md text-label-md scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span>Profile</span>
+</button>
+</nav>
+</body></html>

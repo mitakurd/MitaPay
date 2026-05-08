@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mita Pay - Cards</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="../assets/css/main.css" rel="stylesheet"/>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" defer></script>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-background dark:bg-background w-full top-0 sticky flex justify-between items-center px-container-margin py-4 w-full z-40">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-variant flex items-center justify-center shrink-0">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="A highly detailed close-up portrait of a young woman with a serene expression, used as an avatar in a fintech app. The lighting is soft and natural, creating a bright, modern light-mode aesthetic. The color palette relies on natural skin tones and deep blacks against a pristine white background. The mood is professional yet approachable." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp7h27cSiVfSdr6HomONfKUPra_s9En-zeCByOYSuxW69_DqScehXW4RfjoWVPVnbnNdnSXo1kDkd_MhHWImsB19AfS3KZDptCKOoiAugZFiQYBTiyTzLr7zgtdUlgbZsLUcazymuQ6fOioaDZ-IZcf5-tfJ48ybHR34KNXcKjWOYVYGvJ5dzfL1cZ8_-rkAeEZuau5eN2v0bkExeDKq0PiTLxYbigvYWW2u76paANYgS4iXecXodZsRGWzWCBHpCjnJXWVzubDUbd"/>
+</div>
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary-fixed">Cards</h1>
+</div>
+<button aria-label="Notifications" class="hover:opacity-80 transition-opacity text-primary dark:text-primary-fixed p-2">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<main class="px-container-margin pt-2 max-w-2xl mx-auto">
+<!-- Tabs -->
+<div class="flex p-1 bg-surface-container-high rounded-lg mb-6">
+<button class="flex-1 py-2 px-4 rounded-md bg-surface-container-lowest shadow-sm font-button text-button text-primary text-center transition-all">Virtual Card</button>
+<button class="flex-1 py-2 px-4 rounded-md font-button text-button text-on-surface-variant text-center hover:bg-surface-variant transition-all">Gift Card</button>
+</div>
+<!-- Virtual Card Section -->
+<section class="space-y-stack-lg">
+<!-- Card Container -->
+<div class="relative w-full aspect-[1.586/1] rounded-[20px] p-6 text-on-primary overflow-hidden shadow-[0_15px_30px_rgba(2,4,75,0.08)] bg-gradient-to-br from-primary to-[#2a2d7c]">
+<!-- Background decoration -->
+<div class="absolute -right-10 -top-10 w-48 h-48 bg-white/10 rounded-full blur-2xl"></div>
+<div class="absolute -left-10 -bottom-10 w-32 h-32 bg-secondary-container/20 rounded-full blur-xl"></div>
+<div class="relative z-10 flex flex-col justify-between h-full">
+<div class="flex justify-between items-start">
+<div class="font-headline-md text-headline-md font-bold tracking-tight">Mita Pay</div>
+<span class="material-symbols-outlined text-3xl opacity-80" style="font-variation-settings: 'FILL' 1;">contactless</span>
+</div>
+<div class="space-y-4">
+<div class="font-display-lg text-display-lg tracking-[0.1em] text-shadow-sm flex items-center justify-between">
+<span>**** **** **** 4289</span>
+</div>
+<div class="flex justify-between items-end">
+<div class="flex gap-6">
+<div>
+<p class="font-label-md text-label-md opacity-70 uppercase mb-1">Valid Thru</p>
+<p class="font-body-lg text-body-lg font-medium">12/26</p>
+</div>
+<div>
+<p class="font-label-md text-label-md opacity-70 uppercase mb-1">CVV</p>
+<div class="flex items-center gap-2">
+<p class="font-body-lg text-body-lg font-medium">***</p>
+<button class="opacity-70 hover:opacity-100 transition-opacity"><span class="material-symbols-outlined text-sm">visibility_off</span></button>
+</div>
+</div>
+</div>
+<div class="font-headline-sm text-headline-sm font-bold italic opacity-90">VISA</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Row -->
+<div class="grid grid-cols-4 gap-4 py-2">
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined">ac_unit</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Freeze</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined">info</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Details</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined">content_copy</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Copy</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-12 h-12 rounded-full bg-error-container flex items-center justify-center text-error group-hover:bg-error group-hover:text-on-error transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</div>
+<span class="font-label-md text-label-md text-error">Delete</span>
+</button>
+</div>
+<!-- Create New Card Button -->
+<button class="w-full h-[52px] bg-surface-container-highest text-primary font-button text-button rounded-[14px] flex items-center justify-center gap-2 hover:bg-surface-variant transition-colors border border-outline-variant border-dashed">
+<span class="material-symbols-outlined">add_circle</span>
+                Create New Virtual Card
+            </button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface-container-lowest dark:bg-surface-container-lowest fixed bottom-0 w-full z-50 rounded-t-xl shadow-[0px_-4px_20px_rgba(2,4,75,0.05)] md:hidden">
+<div class="flex justify-around items-center px-4 py-3 pb-safe">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mb-1">qr_code_scanner</span>
+<span class="font-label-md text-label-md">QR Code</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mb-1">history</span>
+<span class="font-label-md text-label-md">History</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container rounded-xl px-3 py-1.5 after:content-[''] after:w-1 after:h-1 after:bg-secondary-container after:rounded-full after:mt-1 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors scale-90 duration-150">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">credit_card</span>
+<span class="font-label-md text-label-md">Cards</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</button>
+</div>
+</nav>
+</body></html>

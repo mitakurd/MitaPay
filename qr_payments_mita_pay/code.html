@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mita Pay - QR Code</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="../assets/css/main.css" rel="stylesheet"/>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" defer></script>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pb-[80px]">
+<!-- TopAppBar -->
+<header class="bg-background dark:bg-background w-full top-0 sticky flex justify-between items-center px-container-margin py-4 w-full z-40">
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 rounded-full overflow-hidden flex-shrink-0 border border-outline-variant hover:opacity-80 transition-opacity">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_pfb_QcTbI7MED9gcxPpEiQe-PPhF_vnpZXhkB7sUVKTWhepe5BtjyBXGAHoHhlUl4paRFX0Q9nTWAYgAXAETWOnY0K57pn0XVBRbzhBkPGzo4XkoIT49b-dCzKFlmKKU9UkShNbngYkGb5NGmR5SjCH6yiNYFeVkv1avU_zDT243B5u83QTLe1stsgrMk2nzHfuGNvgfoTtd_F2x26VCz08JLfPMakNSIBs336ZuQatXkIIS69TZSzLSky4ZdAI-bqPWE8nWxADi"/>
+</button>
+<h1 class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed">Good morning, Mita</h1>
+</div>
+<button class="text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity w-10 h-10 flex items-center justify-center rounded-full active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-container-margin pt-2 pb-6">
+<!-- Tabs -->
+<div class="bg-surface-container-low rounded-xl p-1 mb-6 flex relative">
+<button class="flex-1 py-3 text-center rounded-lg bg-surface-container-lowest shadow-[0_4px_15px_rgba(2,4,75,0.05)] font-button text-primary transition-all z-10">Scan to Transfer</button>
+<button class="flex-1 py-3 text-center rounded-lg text-on-surface-variant font-button hover:text-primary transition-all z-10">My QR Code</button>
+</div>
+<!-- Scan Tab Content (Active) -->
+<section class="flex flex-col items-center justify-center h-[500px] w-full rounded-2xl overflow-hidden relative shadow-[0_4px_20px_rgba(2,4,75,0.06)] bg-surface-container-high">
+<!-- Simulated Camera Feed Background -->
+<img alt="Simulated camera feed showing a blurred background of a coffee shop counter with a payment terminal." class="absolute inset-0 w-full h-full object-cover opacity-60" data-alt="A slightly blurred first-person perspective simulating a smartphone camera feed. The scene shows a modern, bright coffee shop counter made of light wood. A sleek digital payment terminal rests on the counter, partially in focus. The lighting is soft and natural, creating a clean, premium fintech aesthetic. The overall color palette features warm woods, bright whites, and subtle grey metallic accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfC8mZDNn3OGAqvoq_c9zAbGW2434BY7nUaXP9oopmxxwrAu9ZjHKoRnV-IvW3Dqjxv-JTpsgj1-SWoqd18RF7_0s3s4ggQQ6lCof29LSEqI1lpdje0_2lAjfvLRQ-aIWCpKRQD3rwlsIAmJkV-ADnINwfobDzlKk3rwe2Y1t0b8hs5L8v18VpYduZUrDqiIrqYPSeg8-0fm758vilWYNMNDLuY7KZnFrBaucwa0Ew_gkm7i30hWUQRI86QtxlgPnJQ-xVcKUlL7ft"/>
+<!-- Dark Overlay for contrast -->
+<div class="absolute inset-0 bg-black/30"></div>
+<!-- Viewfinder -->
+<div class="relative w-64 h-64 z-10">
+<!-- Gold Corners -->
+<div class="absolute top-0 left-0 w-10 h-10 border-t-4 border-l-4 border-secondary-container rounded-tl-xl"></div>
+<div class="absolute top-0 right-0 w-10 h-10 border-t-4 border-r-4 border-secondary-container rounded-tr-xl"></div>
+<div class="absolute bottom-0 left-0 w-10 h-10 border-b-4 border-l-4 border-secondary-container rounded-bl-xl"></div>
+<div class="absolute bottom-0 right-0 w-10 h-10 border-b-4 border-r-4 border-secondary-container rounded-br-xl"></div>
+<!-- Scanning Line (Static for this test, typically animated) -->
+<div class="absolute top-1/2 left-4 right-4 h-0.5 bg-secondary-container shadow-[0_0_8px_rgba(254,174,44,0.8)]"></div>
+</div>
+<!-- Hint Text -->
+<p class="font-body-md text-on-primary z-10 mt-stack-lg text-center bg-black/50 px-4 py-2 rounded-full backdrop-blur-sm">
+                Align QR code within frame
+            </p>
+<!-- Controls -->
+<div class="absolute bottom-6 left-0 right-0 flex justify-center gap-8 z-10">
+<button class="w-14 h-14 rounded-full bg-surface-container-lowest/20 backdrop-blur-md border border-white/30 flex items-center justify-center text-on-primary hover:bg-white/30 transition-colors">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+</button>
+<button class="w-14 h-14 rounded-full bg-surface-container-lowest/20 backdrop-blur-md border border-white/30 flex items-center justify-center text-on-primary hover:bg-white/30 transition-colors">
+<span class="material-symbols-outlined" data-icon="flashlight_on">flashlight_on</span>
+</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface-container-lowest dark:bg-surface-container-lowest fixed bottom-0 w-full z-50 rounded-t-xl shadow-[0px_-4px_20px_rgba(2,4,75,0.05)] shadow-lg fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe md:hidden">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container rounded-xl px-3 py-1.5 after:content-[''] after:w-1 after:h-1 after:bg-secondary-container after:rounded-full after:mt-1 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="qr_code_scanner" data-weight="fill" style="font-variation-settings: 'FILL' 1;">qr_code_scanner</span>
+<span class="font-label-md text-label-md">QR Code</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+<span class="font-label-md text-label-md">History</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mb-1" data-icon="credit_card">credit_card</span>
+<span class="font-label-md text-label-md">Cards</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant dark:hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</button>
+</nav>
+</body></html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mita Pay Home Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="../assets/css/main.css" rel="stylesheet"/>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" defer></script>
+  </head>
+<body class="bg-surface-container-low text-on-surface font-body-md min-h-screen pb-[88px] md:pb-0 relative antialiased">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-surface-container-low z-40 transition-transform duration-200">
+<div class="flex justify-between items-center px-container-margin py-4 w-full">
+<div class="flex items-center gap-3">
+<img alt="User profile photo" class="w-10 h-10 rounded-full object-cover hover:opacity-80 transition-opacity cursor-pointer border border-surface-variant shadow-sm" data-alt="A close-up portrait of a professional individual looking slightly off-camera with a gentle smile. The lighting is soft and natural, highlighting an approachable and confident demeanor. Set against a clean, minimal light grey background consistent with a modern corporate aesthetic. The focus is sharp, ensuring high detail in the facial features and subtle textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8jkCG25iTCUEbloWp3hyJieHxukhLsDHG-TrRmLdsdotYjKXtBE453jsXq5Ox0br8OcAT-VhGwj-wyrImHeGdck4OOoLyLQErz9Rr-20stlp68vTfSHXqouzkRbxm4zT1UsEhCB0MYhN51nYc6ejFwBEOfiuaeFOW3I1DWSy_YHs3bIOVdklOonDYj5-6g7f3laOxif_eDISt6gha9yYfUuL5B4NoQ8-RBbhc6T6xzID19VqMBBUwNVI00f-BLLvK60ryO0yenkCL"/>
+<div>
+<h1 class="font-headline-sm text-headline-sm text-primary">Good morning, Mita</h1>
+</div>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-highest text-primary hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<main class="px-container-margin md:px-8 max-w-7xl mx-auto space-y-stack-lg pt-2">
+<!-- Wallet Balance Card -->
+<section>
+<div class="bg-primary text-on-primary rounded-[20px] p-6 relative overflow-hidden shadow-[0_15px_30px_-15px_rgba(2,4,75,0.2)]">
+<!-- Decorative background elements -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+<div class="absolute bottom-0 left-0 w-48 h-48 bg-secondary-container/10 rounded-full blur-2xl translate-y-1/2 -translate-x-1/4"></div>
+<div class="relative z-10 flex flex-col gap-6">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-on-primary/80">Total Balance</span>
+<button class="text-on-primary/60 hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+</div>
+<div class="bg-primary-container px-3 py-1 rounded-full border border-white/10 flex items-center gap-2">
+<span class="font-label-md text-label-md text-on-primary/90">ID: 4829 ••••</span>
+<span class="material-symbols-outlined text-[14px] text-on-primary/60">content_copy</span>
+</div>
+</div>
+<div>
+<span class="font-display-lg text-display-lg tracking-tight">$24,582.00</span>
+</div>
+<div class="flex gap-4 pt-2">
+<button class="flex-1 bg-white text-primary font-button text-button h-[48px] rounded-xl hover:bg-surface-variant transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                            Add Money
+                        </button>
+<button class="flex-1 bg-white/10 border border-white/20 text-on-primary font-button text-button h-[48px] rounded-xl hover:bg-white/20 transition-colors flex items-center justify-center gap-2 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[20px]">send</span>
+                            Transfer
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Actions Grid -->
+<section>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-stack-md">Quick Actions</h2>
+<div class="grid grid-cols-4 gap-4">
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-14 h-14 bg-surface-container-highest rounded-[16px] flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors shadow-sm">
+<span class="material-symbols-outlined">qr_code_scanner</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant text-center leading-tight">Transfer<br/>QR</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-14 h-14 bg-surface-container-highest rounded-[16px] flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors shadow-sm">
+<span class="material-symbols-outlined">qr_code</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant text-center leading-tight">Receive<br/>QR</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-14 h-14 bg-surface-container-highest rounded-[16px] flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors shadow-sm">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant text-center leading-tight">Add<br/>Money</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-14 h-14 bg-surface-container-highest rounded-[16px] flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors shadow-sm">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant text-center leading-tight">Money<br/>Out</span>
+</button>
+<button class="flex flex-col items-center gap-2 group mt-2">
+<div class="w-14 h-14 bg-surface-container-highest rounded-[16px] flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors shadow-sm">
+<span class="material-symbols-outlined">point_of_sale</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant text-center leading-tight">Make<br/>Payment</span>
+</button>
+<button class="flex flex-col items-center gap-2 group mt-2">
+<div class="w-14 h-14 bg-surface-container-highest rounded-[16px] flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors shadow-sm">
+<span class="material-symbols-outlined">atm</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant text-center leading-tight">Withdraw</span>
+</button>
+<button class="flex flex-col items-center gap-2 group mt-2">
+<div class="w-14 h-14 bg-surface-container-highest rounded-[16px] flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors shadow-sm">
+<span class="material-symbols-outlined">public</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant text-center leading-tight">Remittance</span>
+</button>
+<button class="flex flex-col items-center gap-2 group mt-2">
+<div class="w-14 h-14 bg-surface-container-highest rounded-[16px] flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors shadow-sm">
+<span class="material-symbols-outlined">account_balance</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant text-center leading-tight">Bank<br/>Transfer</span>
+</button>
+</div>
+</section>
+<!-- More Features Bento -->
+<section>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-stack-md">More Features</h2>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-surface-container-lowest p-4 rounded-[16px] flex flex-col gap-3 items-start shadow-[0_8px_20px_rgba(2,4,75,0.03)] hover:shadow-[0_12px_25px_rgba(2,4,75,0.06)] transition-shadow border border-surface-variant/50">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">credit_card</span>
+</div>
+<div class="text-left">
+<span class="font-button text-button block text-on-surface">Virtual Card</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Manage online</span>
+</div>
+</button>
+<button class="bg-surface-container-lowest p-4 rounded-[16px] flex flex-col gap-3 items-start shadow-[0_8px_20px_rgba(2,4,75,0.03)] hover:shadow-[0_12px_25px_rgba(2,4,75,0.06)] transition-shadow border border-surface-variant/50">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">redeem</span>
+</div>
+<div class="text-left">
+<span class="font-button text-button block text-on-surface">Gift Card</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Send a gift</span>
+</div>
+</button>
+<button class="bg-surface-container-lowest p-4 rounded-[16px] flex flex-col gap-3 items-start shadow-[0_8px_20px_rgba(2,4,75,0.03)] hover:shadow-[0_12px_25px_rgba(2,4,75,0.06)] transition-shadow border border-surface-variant/50">
+<div class="w-10 h-10 rounded-full bg-[#E8F3FF] flex items-center justify-center text-[#0066FF]">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<div class="text-left">
+<span class="font-button text-button block text-on-surface">Bill Payment</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Pay utilities</span>
+</div>
+</button>
+<button class="bg-surface-container-lowest p-4 rounded-[16px] flex flex-col gap-3 items-start shadow-[0_8px_20px_rgba(2,4,75,0.03)] hover:shadow-[0_12px_25px_rgba(2,4,75,0.06)] transition-shadow border border-surface-variant/50">
+<div class="w-10 h-10 rounded-full bg-[#F3E8FF] flex items-center justify-center text-[#7C3AED]">
+<span class="material-symbols-outlined">phone_iphone</span>
+</div>
+<div class="text-left">
+<span class="font-button text-button block text-on-surface">Mobile TopUp</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Recharge data</span>
+</div>
+</button>
+</div>
+</section>
+<!-- Recent Transactions -->
+<section class="pb-8">
+<div class="flex justify-between items-center mb-stack-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Recent Transactions</h2>
+<button class="font-label-md text-label-md text-primary hover:opacity-80">View All</button>
+</div>
+<div class="bg-surface-container-lowest rounded-[16px] shadow-[0_8px_20px_rgba(2,4,75,0.03)] border border-surface-variant/50 overflow-hidden">
+<div class="p-4 flex items-center justify-between border-b border-surface-variant/50 hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+<img alt="Netflix Logo" class="w-full h-full object-cover rounded-full p-2 bg-white" data-alt="A clean, minimalist logo graphic representing a popular streaming service, featuring a simple stylized 'N' or play icon. The image is bright and modern, set on a plain white background, adhering to a sophisticated corporate visual language." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmMnJ3w2lNAAmoguLf5LzeFpnZZjT7dfC0J3a2wILnJC7keNeTC7i7m-M1NYEif_6ibnM6NkHq84IrghH90eZAH575aYZzwTxFLetqswxEAXukIIvWb6b4gNI94-txaoSfq_ui3i7EgHhl9yjC9g2LM6gzH73yStTA_Gaxq6ju8Ji-8LBlv6gG-pPKeNDBQmmGpdA12l8LwiZ4mH4-QHYpWHABqdoP46erZPC2NLKxcIQLZg4RWX0Liru7rudsdtI6OIHSY4EOPQn2"/>
+</div>
+<div>
+<span class="font-body-md text-body-md font-semibold text-on-surface block">Netflix Subscription</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Today, 10:24 AM</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-body-md text-body-md font-semibold text-on-surface block">-$15.99</span>
+</div>
+</div>
+<div class="p-4 flex items-center justify-between border-b border-surface-variant/50 hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">south_west</span>
+</div>
+<div>
+<span class="font-body-md text-body-md font-semibold text-on-surface block">Transfer from Sarah</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Yesterday, 04:30 PM</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-body-md text-body-md font-semibold text-[#10B981] block">+$250.00</span>
+</div>
+</div>
+<div class="p-4 flex items-center justify-between hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">coffee</span>
+</div>
+<div>
+<span class="font-body-md text-body-md font-semibold text-on-surface block">Starbucks</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Oct 12, 08:15 AM</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-body-md text-body-md font-semibold text-on-surface block">-$4.50</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-surface-container-lowest shadow-[0px_-4px_20px_rgba(2,4,75,0.05)] z-50 rounded-t-xl md:hidden">
+<button class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-xl px-3 py-1.5 after:content-[''] after:w-1 after:h-1 after:bg-secondary-container after:rounded-full after:mt-1 scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors rounded-xl">
+<span class="material-symbols-outlined">qr_code_scanner</span>
+<span class="font-label-md text-label-md mt-1">QR Code</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors rounded-xl">
+<span class="material-symbols-outlined">history</span>
+<span class="font-label-md text-label-md mt-1">History</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors rounded-xl">
+<span class="material-symbols-outlined">credit_card</span>
+<span class="font-label-md text-label-md mt-1">Cards</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors rounded-xl">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</button>
+</nav>
+<!-- Desktop SideNav Placeholder (Hidden on Mobile) -->
+<aside class="hidden md:flex flex-col fixed left-0 top-0 h-screen w-[240px] bg-surface-container-lowest shadow-[4px_0_24px_rgba(2,4,75,0.03)] z-50 p-6">
+<div class="font-headline-md text-headline-md font-bold text-primary mb-12">Mita Pay</div>
+<nav class="flex flex-col gap-2">
+<button class="flex items-center gap-3 bg-primary text-on-primary px-4 py-3 rounded-xl font-button text-button transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+                Home
+            </button>
+<button class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-variant px-4 py-3 rounded-xl font-button text-button transition-colors">
+<span class="material-symbols-outlined">qr_code_scanner</span>
+                QR Code
+            </button>
+<button class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-variant px-4 py-3 rounded-xl font-button text-button transition-colors">
+<span class="material-symbols-outlined">history</span>
+                History
+            </button>
+<button class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-variant px-4 py-3 rounded-xl font-button text-button transition-colors">
+<span class="material-symbols-outlined">credit_card</span>
+                Cards
+            </button>
+<button class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-variant px-4 py-3 rounded-xl font-button text-button transition-colors">
+<span class="material-symbols-outlined">person</span>
+                Profile
+            </button>
+</nav>
+</aside>
+</body></html>

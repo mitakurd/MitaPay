@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mita Pay - Notifications</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="../assets/css/main.css" rel="stylesheet"/>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" defer></script>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased pb-[80px]">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-background flex justify-between items-center px-container-margin py-4">
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">Notifications</h1>
+</div>
+<button class="font-label-md text-label-md text-primary font-medium hover:opacity-80 transition-opacity">
+            Mark all read
+        </button>
+</header>
+<main class="px-container-margin flex flex-col gap-stack-lg mt-4">
+<!-- Filter Tabs -->
+<div class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+<button class="px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap">All</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md whitespace-nowrap">Transactions</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md whitespace-nowrap">Security</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md whitespace-nowrap">Updates</button>
+</div>
+<!-- Notification List -->
+<div class="flex flex-col gap-6">
+<!-- Group: Today -->
+<section>
+<h2 class="font-label-md text-label-md text-on-surface-variant mb-stack-sm px-2 uppercase tracking-wider">Today</h2>
+<div class="flex flex-col gap-2">
+<!-- Unread Notification (Money Received) -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 flex gap-4 items-start shadow-[0px_4px_20px_rgba(2,4,75,0.04)] relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="w-12 h-12 rounded-full bg-[#E8F5E9] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[#2E7D32]" data-icon="arrow_downward">arrow_downward</span>
+</div>
+<div class="flex flex-col gap-1 flex-1">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-on-background font-semibold">Payment Received</h3>
+<span class="font-label-md text-label-md text-on-surface-variant">2m ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">You received $450.00 from Sarah Jenkins for "Dinner split".</p>
+</div>
+</div>
+<!-- Read Notification (Security) -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 flex gap-4 items-start shadow-[0px_4px_20px_rgba(2,4,75,0.04)]">
+<div class="w-12 h-12 rounded-full bg-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-error" data-icon="shield_lock">shield_lock</span>
+</div>
+<div class="flex flex-col gap-1 flex-1 opacity-70">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-on-background">New Login Device</h3>
+<span class="font-label-md text-label-md text-on-surface-variant">2h ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">We detected a new login from an iPhone 14 Pro in Seattle, WA.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Group: Yesterday -->
+<section>
+<h2 class="font-label-md text-label-md text-on-surface-variant mb-stack-sm px-2 uppercase tracking-wider">Yesterday</h2>
+<div class="flex flex-col gap-2">
+<!-- Read Notification (Money Sent) -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 flex gap-4 items-start shadow-[0px_4px_20px_rgba(2,4,75,0.04)]">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="arrow_upward">arrow_upward</span>
+</div>
+<div class="flex flex-col gap-1 flex-1 opacity-70">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-on-background">Payment Sent</h3>
+<span class="font-label-md text-label-md text-on-surface-variant">Yesterday</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">You successfully sent $120.00 to Electric Co. for your monthly bill.</p>
+</div>
+</div>
+<!-- Read Notification (Promo/Update) -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 flex gap-4 items-start shadow-[0px_4px_20px_rgba(2,4,75,0.04)]">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="stars">stars</span>
+</div>
+<div class="flex flex-col gap-1 flex-1 opacity-70">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-on-background">Cashback Earned</h3>
+<span class="font-label-md text-label-md text-on-surface-variant">Yesterday</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">You earned $12.50 in cashback from your recent grocery purchases.</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Optional Empty State (Hidden by default, included for structure) -->
+<div class="hidden flex-col items-center justify-center py-12 text-center">
+<div class="w-32 h-32 mb-6 rounded-full bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-6xl text-outline-variant" data-icon="notifications_off">notifications_off</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">No new notifications</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[250px]">You're all caught up! Check back later for updates and transaction alerts.</p>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-surface-container-lowest z-50 rounded-t-xl shadow-[0px_-4px_20px_rgba(2,4,75,0.05)] md:hidden">
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors rounded-xl">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors rounded-xl">
+<span class="material-symbols-outlined mb-1" data-icon="qr_code_scanner">qr_code_scanner</span>
+<span class="font-label-md text-label-md">QR Code</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors rounded-xl">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+<span class="font-label-md text-label-md">History</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors rounded-xl">
+<span class="material-symbols-outlined mb-1" data-icon="credit_card">credit_card</span>
+<span class="font-label-md text-label-md">Cards</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-variant transition-colors rounded-xl">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</button>
+</nav>
+</body></html>

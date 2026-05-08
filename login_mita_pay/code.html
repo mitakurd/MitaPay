@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mita Pay - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="../assets/css/main.css" rel="stylesheet"/>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" defer></script>
+</head>
+<body class="bg-background min-h-screen flex items-center justify-center font-body-md text-on-surface p-container-margin md:bg-surface-container-low">
+<main class="w-full max-w-[440px] bg-surface-container-lowest rounded-[16px] md:shadow-[0px_4px_20px_rgba(2,4,75,0.05)] md:p-[40px] p-[20px] flex flex-col gap-stack-lg relative overflow-hidden">
+<!-- Header / Logo Area -->
+<header class="flex flex-col items-center gap-stack-md mt-section-padding md:mt-0">
+<div class="w-16 h-16 rounded-2xl overflow-hidden bg-primary-fixed flex items-center justify-center">
+<img alt="Mita Pay Logo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQktWBCGZujO-v2QhP7vsoXEbcEjM_I7KS7zqLaacdZXP9gtvzk5nPjtX7EubX6Q1ZEhBHypriSTtBSkPht_-QpdgR2QXoJYccmx8OfNqI1qwetgUMe1lSSycRzrpIEBk7DczO3BbC155ipVeJbgOLR65PJzSEbtrPs8V6ySqkjSwS4dCPc0cmFe_C8jNb0nWzRBRxA3vTvUo4msTFa41RqAhYqVX2cJiMc2YuSSZ7K96X8QHs7V-fRCtCNblUJsdM9eQ8G5t_-lQY"/>
+</div>
+<div class="text-center">
+<h1 class="font-headline-md text-headline-md text-primary mb-1">Welcome Back</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Sign in to your Mita Pay account</p>
+</div>
+</header>
+<!-- Form Area -->
+<form action="#" class="flex flex-col gap-stack-md" method="POST">
+<!-- Email Field -->
+<div class="flex flex-col gap-stack-sm">
+<label class="font-label-md text-label-md text-on-surface-variant" for="email">Email Address</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<input class="w-full h-[52px] pl-12 pr-4 bg-surface-container-lowest border border-outline-variant rounded-xl focus:border-primary focus:ring-2 focus:ring-primary-fixed focus:outline-none transition-all font-body-md text-body-md text-on-surface placeholder:text-outline" id="email" name="email" placeholder="you@example.com" required="" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="flex flex-col gap-stack-sm">
+<label class="font-label-md text-label-md text-on-surface-variant" for="password">Password</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined" data-icon="lock">lock</span>
+</div>
+<input class="w-full h-[52px] pl-12 pr-12 bg-surface-container-lowest border border-outline-variant rounded-xl focus:border-primary focus:ring-2 focus:ring-primary-fixed focus:outline-none transition-all font-body-md text-body-md text-on-surface placeholder:text-outline" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+<button aria-label="Toggle password visibility" class="absolute inset-y-0 right-0 pr-4 flex items-center text-outline hover:text-primary transition-colors focus:outline-none" type="button">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<!-- Forgot Password & Sign In -->
+<div class="flex flex-col gap-stack-md pt-stack-sm">
+<div class="flex justify-end">
+<a class="font-label-md text-label-md text-primary hover:text-primary-container transition-colors" href="#">Forgot Password?</a>
+</div>
+<button class="w-full h-[52px] bg-primary text-on-primary rounded-[14px] font-button text-button hover:bg-primary-container active:scale-[0.98] transition-all flex items-center justify-center" type="submit">
+                    Sign In
+                </button>
+</div>
+</form>
+<!-- Divider -->
+<div class="relative flex items-center my-stack-sm">
+<div class="flex-grow border-t border-surface-variant"></div>
+<span class="flex-shrink-0 mx-4 font-label-md text-label-md text-outline-variant">or</span>
+<div class="flex-grow border-t border-surface-variant"></div>
+</div>
+<!-- Alternative Logins -->
+<div class="flex flex-col gap-stack-md">
+<button class="w-full h-[52px] bg-surface-container-lowest border border-outline-variant text-on-surface rounded-[14px] font-button text-button hover:bg-surface-container-low active:scale-[0.98] transition-all flex items-center justify-center gap-2" type="button">
+<img alt="Google" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqxOMbaAyKWScLBpyZX8d091fEEVexAkSw_nBv09cl5MwEeT1ezuq66ApkywVR3QXbyFXrrbvfXuCdwLeUUinRi3RGeFR38gxGhv6cxuXQgwt4LgrFsIG-YnybuB0wPozH2D656x7VwoQr5_YFr1y_Hw2MhjvDgL-GPbBaOQnUCpvpUNIsUWEpvHBl-eRELZfp5H0EaDll5R1T2Ca-G2tjgFH1y9MXnwzmzFNfGbr4Ihz4Yw_zEgNr1SCRrN7SGalzRQ8xKkukAuCx"/>
+                Sign in with Google
+            </button>
+<button class="w-full h-[52px] bg-surface-container-lowest border border-primary text-primary rounded-[14px] font-button text-button hover:bg-primary-fixed hover:bg-opacity-20 active:scale-[0.98] transition-all flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined" data-icon="fingerprint">fingerprint</span>
+                Biometric Login
+            </button>
+</div>
+<!-- Sign Up Link -->
+<p class="text-center font-body-md text-body-md text-on-surface-variant mt-stack-sm">
+            Don't have an account? 
+            <a class="font-button text-button text-primary hover:text-primary-container transition-colors ml-1" href="#">Sign Up</a>
+</p>
+<p class="text-center font-body-md text-label-md text-on-surface-variant mt-stack-md opacity-70">
+            &copy; 2026 Mita Pay. A Mita Kurd Company.
+</p>
+</main>
+</body></html>
